@@ -2,10 +2,7 @@ import os
 import sys
 import datetime
 import importlib.metadata
-# ok
-# Set API Key fallbacks so they are globally available in the microservice environment
-os.environ.setdefault("GEMINI_API_KEY", "##")
-os.environ.setdefault("GROQ_API_KEY", "##")
+# Optional AI provider keys are read from environment variables (GEMINI_API_KEY, GROQ_API_KEY)
 
 # Compatibility patch for Werkzeug 3.x with Flask 2.x
 import werkzeug

@@ -1,7 +1,10 @@
 const jwt = require('jsonwebtoken');
 const User = require('../models/User');
 
-const JWT_SECRET = process.env.JWT_SECRET || 'super_secret_jwt_key_sme_bi_2026';
+const JWT_SECRET = process.env.JWT_SECRET || 'REPLACE_WITH_ENV_JWT_SECRET';
+if (!process.env.JWT_SECRET) {
+  console.warn('[Auth] JWT_SECRET is not set in environment variables. Set JWT_SECRET in your .env file.');
+}
 
 /**
  * Middleware to authenticate requests using JWT
