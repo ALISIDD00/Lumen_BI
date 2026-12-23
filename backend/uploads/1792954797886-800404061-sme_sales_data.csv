@@ -1,0 +1,31 @@
+date,product,category,region,units_sold,price,sales
+2025-01-01,Espresso Blend,Beverages,North,45,18.5,832.5
+2025-01-02,Single Origin Beans,Beverages,North,52,22.0,1144.0
+2025-01-03,Cold Brew Pack,Beverages,South,38,15.0,570.0
+2025-01-04,Matcha Green Tea,Beverages,East,64,24.0,1536.0
+2025-01-05,French Press Pot,Equipment,West,19,45.0,855.0
+2025-01-06,Espresso Blend,Beverages,South,58,18.5,1073.0
+2025-01-07,Single Origin Beans,Beverages,East,49,22.0,1078.0
+2025-01-08,Pour Over Kettle,Equipment,North,22,55.0,1210.0
+2025-01-09,Cold Brew Pack,Beverages,West,44,15.0,660.0
+2025-01-10,Espresso Blend,Beverages,North,71,18.5,1313.5
+2025-01-11,Ceramic Mug Set,Merchandise,East,30,28.0,840.0
+2025-01-12,French Press Pot,Equipment,North,25,45.0,1125.0
+2025-01-13,Single Origin Beans,Beverages,South,60,22.0,1320.0
+2025-01-14,Cold Brew Pack,Beverages,East,55,15.0,825.0
+2025-01-15,Espresso Blend,Beverages,West,68,18.5,1258.0
+2025-01-16,Matcha Green Tea,Beverages,North,80,24.0,1920.0
+2025-01-17,Pour Over Kettle,Equipment,South,29,55.0,1595.0
+2025-01-18,Ceramic Mug Set,Merchandise,West,42,28.0,1176.0
+2025-01-19,Single Origin Beans,Beverages,East,75,22.0,1650.0
+2025-01-20,Espresso Blend,Beverages,North,85,18.5,1572.5
+2025-01-21,Cold Brew Pack,Beverages,North,62,15.0,930.0
+2025-01-22,French Press Pot,Equipment,South,31,45.0,1395.0
+2025-01-23,Matcha Green Tea,Beverages,West,92,24.0,2208.0
+2025-01-24,Pour Over Kettle,Equipment,East,35,55.0,1925.0
+2025-01-25,Single Origin Beans,Beverages,North,88,22.0,1936.0
+2025-01-26,Espresso Blend,Beverages,South,94,18.5,1739.0
+2025-01-27,Ceramic Mug Set,Merchandise,North,50,28.0,1400.0
+2025-01-28,Cold Brew Pack,Beverages,East,70,15.0,1050.0
+2025-01-29,Matcha Green Tea,Beverages,North,105,24.0,2520.0
+2025-01-30,Espresso Blend,Beverages,West,98,18.5,1813.0
